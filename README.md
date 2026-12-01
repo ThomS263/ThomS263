@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<h1>Seas 🤗 I'm ThomS263 16</h1>
+<h1>Seas 🤗 I'm ThomS263 </h1>
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Hobby+Engineer+from+Austria+%F0%9F%87%A6%F0%9F%87%B9;C+%2F+C%2B%2B+%26+Python+Developer;Active+Member+%40+FF+Ober-Grafendorf+%F0%9F%94%A5" alt="Typing SVG">
 </p>
