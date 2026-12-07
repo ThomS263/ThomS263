@@ -1,39 +1,54 @@
 <div align="center">
-
-
-<h1>Seas 🤗 I'm ThomS263 </h1>
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Hobby+Engineer+from+Austria+%F0%9F%87%A6%F0%9F%87%B9;C+%2F+C%2B%2B+%26+Python+Developer;Active+Member+%40+FF+Ober-Grafendorf+%F0%9F%94%A5" alt="Typing SVG">
-</p>
-<h3>Tech Stack & Tools</h3>
-<p>
-    <img src="https://img.shields.io/badge/CLion-26a69a?style=for-the-badge&logo=clion&logoColor=white" alt="CLion">
-    &nbsp;
-    <img src="https://img.shields.io/badge/PyCharm-21d789?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm">
-    &nbsp;
-    <img src="https://img.shields.io/badge/WebStorm-087cfa?style=for-the-badge&logo=webstorm&logoColor=white" alt="WebStorm">  
-</p>
-<p>
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-    &nbsp;
-    <img src="https://img.shields.io/badge/Cloudflare-f38020?style=for-the-badge&logo=Cloudflare&logoColor=white" alt="Cloudflare">
-</p>
-<p>
-    <img src="https://img.shields.io/badge/C-0071D5?style=for-the-badge&logo=c&logoColor=white" alt="C">
-    &nbsp;
-    <img src="https://img.shields.io/badge/C++-0071D5?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-    &nbsp;
-    <img src="https://img.shields.io/badge/Python-3d74a1?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-</p>
-<h3>Voluntary Work</h3>
-<p>
-    <a href="https://www.ff-grafendorf.at/neuigkeiten/" target="_blank">
-        <img src="https://img.shields.io/badge/Freiwillige_Feuerwehr-Ober--Grafendorf-D32F2F?style=for-the-badge" alt="Freiwillige Feuerwehr Ober-Grafendorf">
-    </a>
-</p>
-<h3>GitHub Stats</h3>
-<p>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThomS263&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak">
-</p>
+  <h1>Servus, ich bin ThomS263 👋</h1>
+  <p><strong>Hobby-Entwickler aus Österreich · Self-hosting · Open Source · Feuerwehr</strong></p>
+  <p>
+    <a href="https://thoms263.github.io/"><img alt="Projektwebseite" src="https://img.shields.io/badge/Projektwebseite-173c34?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+    <a href="https://github.com/ThomS263?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  </p>
 </div>
 
+## Was ich entwickle
+
+Ich baue praktische Anwendungen, die auf dem eigenen Server laufen und ohne Werbetracking auskommen. Mein Schwerpunkt liegt auf verständlicher Bedienung, mobilen Oberflächen, Docker/CasaOS und Home Assistant.
+
+| Projekt | Beschreibung | Plattformen |
+| --- | --- | --- |
+| [**Foto-Upload**](https://github.com/ThomS263/foto-upload) | Private Foto- und Videoalben für Feiern und Reisen mit QR-Codes, Galerie, Backups und optionaler Cloud-Sicherung | Docker · CasaOS · Web |
+| [**Foto-Upload Android**](https://github.com/ThomS263/foto-upload-android) | Native Begleit-App mit Teilen, Kamera und Offline-Warteschlange | Android |
+| [**Foto-Upload Home Assistant**](https://github.com/ThomS263/foto-upload-home-assistant) | HACS-Integration und Add-on mit Sensoren, Diagnose und Benachrichtigungen | Home Assistant · HACS |
+| [**Foto-Upload Local**](https://github.com/ThomS263/foto-upload-local) | Lokaler Eventserver mit Desktop-App und Plasma-Widget | Linux · KDE Plasma |
+| [**Event-Preisliste**](https://github.com/ThomS263/event-preisliste) | Mobile Preislisten, QR-Codes, Stände und interaktive Pläne für Veranstaltungen | Docker · CasaOS · Web |
+
+<div align="center">
+  <a href="https://thoms263.github.io/foto-upload/"><strong>Foto-Upload ausprobieren</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://thoms263.github.io/event-preisliste/"><strong>Event-Preisliste ausprobieren</strong></a>
+</div>
+
+## Technik
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=111)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?logo=homeassistant&logoColor=white)
+![KDE Plasma](https://img.shields.io/badge/KDE_Plasma-1D99F3?logo=kde&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+
+## Grundsätze
+
+- Daten sollen möglichst auf dem eigenen Server bleiben.
+- Installation und Updates sollen auch ohne tiefes Linux-Wissen verständlich sein.
+- Barrierefreiheit, deutsche und englische Oberflächen sowie mobile Bedienung gehören von Anfang an dazu.
+- Releases werden automatisiert gebaut und mit Tests sowie Sicherheitsprüfungen kontrolliert.
+
+## Ehrenamt
+
+Ich bin Mitglied der [Freiwilligen Feuerwehr Ober-Grafendorf](https://www.ff-grafendorf.at/neuigkeiten/) und verbinde Technik gerne mit Lösungen für Vereine und Veranstaltungen.
+
+---
+
+<div align="center">
+  <sub>Alle öffentlichen Projekte, Demos und Installationswege findest du auf <a href="https://thoms263.github.io/">thoms263.github.io</a>.</sub>
+</div>
