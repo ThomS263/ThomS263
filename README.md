@@ -13,11 +13,11 @@ Ich baue praktische Anwendungen, die auf dem eigenen Server laufen und ohne Werb
 
 | Projekt | Beschreibung | Plattformen |
 | --- | --- | --- |
-| [**Foto-Upload**](https://github.com/ThomS263/foto-upload) | Private Foto- und Videoalben für Feiern und Reisen mit QR-Codes, Galerie, Backups und optionaler Cloud-Sicherung | Docker · CasaOS · Web |
-| [**Foto-Upload Android**](https://github.com/ThomS263/foto-upload-android) | Native Begleit-App mit Teilen, Kamera und Offline-Warteschlange | Android |
+| [**Foto-Upload**](https://github.com/ThomS263/foto-upload) | Private Alben mit QR-Codes, Galerie, kontrollierter Cloud-Wiederherstellung und Admin-Benachrichtigungen | Docker · CasaOS · Web |
+| [**Foto-Upload Android**](https://github.com/ThomS263/foto-upload-android) | Native Galerie, Teilen, Kamera, Mehrfachziele und verwaltbare Offline-Warteschlange | Android |
 | [**Foto-Upload Home Assistant**](https://github.com/ThomS263/foto-upload-home-assistant) | HACS-Integration und Add-on mit Sensoren, Diagnose und Benachrichtigungen | Home Assistant · HACS |
 | [**Foto-Upload Local**](https://github.com/ThomS263/foto-upload-local) | Lokaler Eventserver mit Desktop-App und Plasma-Widget | Linux · KDE Plasma |
-| [**Event-Preisliste**](https://github.com/ThomS263/event-preisliste) | Mobile Preislisten, QR-Codes, Stände und interaktive Pläne für Veranstaltungen | Docker · CasaOS · Web |
+| [**Event-Preisliste**](https://github.com/ThomS263/event-preisliste) | Mobile Preislisten, Kassenmodus, Stand-QR-Codes, Offline-Ansicht und interaktive Pläne | Docker · CasaOS · Web |
 
 <div align="center">
   <a href="https://thoms263.github.io/foto-upload/"><strong>Foto-Upload ausprobieren</strong></a>
